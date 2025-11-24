@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Palm Bistro - Reservations</title>
+    <link rel="stylesheet" href="styles/bistro.css"/>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/palm-bistro-logo.jpg" alt="The Palm Bistro Logo">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservations.html" class="active">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- RESERVATION HERO -->
+    <section class="reservation-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Reserve Your Experience</h1>
+            <p>Indulge in tropical luxury — book your table today.</p>
+        </div>
+    </section>
+
+
+    <!-- RESERVATION FORM SECTION -->
+    <section class="reserve-section">
+        <h2>Book a Table</h2>
+        <p class="reserve-text">
+            Whether you're celebrating a special occasion or enjoying a night out, we ensure an unforgettable dining experience.
+        </p>
+
+        <form class="reservation-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="+233 555 123 456" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Time</label>
+                    <input type="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select required>
+                        <option value="">Select</option>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                        <option>5 Guests</option>
+                        <option>6 Guests</option>
+                        <option>7+ Guests</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group full">
+                <label>Special Requests</label>
+                <textarea placeholder="Allergies, celebrations, seating preferences…"></textarea>
+            </div>
+
+            <button type="submit" class="btn reserve-btn">Confirm Reservation</button>
+
+            <p class="fine-print">
+                *For parties of 7 or more, our team will contact you directly to finalize arrangements.
+            </p>
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 The Palm Bistro. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
